@@ -1,0 +1,334 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+nav{
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: #ffff;
+}
+.nav_content{
+    margin: auto;
+    padding: 1.5rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo a{
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #a855f6;
+    transition: 0.3s;
+}
+.logo a:hover{
+    color: #7b3ef3;
+}
+ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 1.5rem;
+}
+ul li a{
+    padding: 0.5rem 1rem;
+    border: 5px solid gray;
+    border-radius: 12px;
+    font-weight: 600;
+    color: black;
+    transition: 0.3s;
+    cursor: pointer;
+}
+ul li a:hover{
+    /*color: #a855f6;*/
+    color: #1e3a8a;
+    border-top-color: #7b3ef3;
+    border-bottom-color: #7b3ef3 ;
+    background-color: #eeff;
+}
+.home{
+    background-color: #e5e3e8;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 7px;
+    
+   
+    
+    
+}
+.section_container{
+    min-height: 100vh;
+    min-width: 100%;
+    margin: auto;
+    padding: rem;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 4em;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.subtitle{
+    letter-spacing: 2px;
+    color: #6b7280;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+.title{
+    font-size: 2.5rem;
+    font-weight: 500;
+    line-height: 3rem;
+    color: #1f2937;
+    margin-bottom: 1rem; 
+}
+.title span{
+    font-weight: bold;
+}
+.description{
+    line-height: 1.5rem;
+    color: #6b7280;
+    margin-bottom: 2rem;
+}
+.action_button{
+    display: flex;
+    gap: 1rem;
+}
+.action_button button{
+    font-size: 1rem;
+    font-weight: 770;
+    letter-spacing: 2px;
+    padding: 1rem 2rem;
+    outline: none;
+    border: 3px solid #a855f6;
+    border-radius: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.hire_me{
+    background-color: #7b3ef3;
+}
+.portfolio{
+    background-color: #7b3ef3;
+}
+.hire_me:hover{
+    background-color: #7b3ef3;
+    color: #ffff;
+}
+.portfolio:hover{
+    background-color: #7b3ef3;
+    color: #ffff;
+}
+.image{
+    display: grid;
+    place-items: center;
+}
+.image img{
+    width: 88%;
+    height: 70%;
+    border-radius: 100%;
+}
+.social{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 22px;
+}
+.social a{
+    margin-bottom: 2rem;
+    font-size: 22px;
+}
+
+
+.about-container {
+    background-color: #f8f7fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 90px ;  /* increased padding */
+    gap: 80px;          /* more space between image and text */
+    flex-direction: row-reverse;
+    min-height: 100vh;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 3rem;    /* bigger heading */
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.about-text h2 span {
+    color: #7b3ef3;
+}
+
+.about-text p {
+    font-size: 1.2rem;   /* larger paragraph text */
+    line-height: 1.8;
+    margin: 25px 0;
+    color: #444;
+}
+
+.about-img {
+    flex: 1;
+    text-align: center;
+}
+
+.about-img img {
+    width: 90%;          /* bigger image */
+    height: 100%;
+    border-radius: 100%;  /* keep round */
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.info-box {
+    font-size: 1.1rem;   /* make contact info bigger */
+    margin-top: 10px;
+    color: #333;
+}
+
+.info-box i {
+    font-size: 1.3rem;   /* make icons slightly bigger */
+    margin-right: 8px;
+    color: #7b3ef3;
+}
+
+/* Skills Section */
+.skills {
+    padding: 80px 10%;
+    background-color: #f8f7fa;
+    text-align: center;
+    min-height: 100vh;
+}
+
+.skills h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.skills h2 span {
+    color: #7f00ff;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* exactly 3 per row */
+    gap: 40px; /* more spacing */
+    justify-items: center; /* center align cards */
+}
+
+.skill-card {
+    background: #fff;
+    width: 320px;  /* bigger card */
+    padding: 35px; /* more padding inside */
+    border-radius: 15px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+    transition: transform 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+}
+
+.skill-card i {
+    font-size: 45px;
+    margin-bottom: 15px;
+    color: #7f00ff;
+}
+
+.skill-card h3 {
+    margin-bottom: 18px;
+    font-size: 1.5rem;
+    color: #444;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px; /* thicker bar */
+    background: #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    border-radius: 6px;
+}
+
+/* Colors */
+.progress.html { width: 90%; background: #e34c26; }
+.progress.css { width: 85%; background: #264de4; }
+.progress.js { width: 80%; background: #f7df1e; }
+.progress.react { width: 75%; background: #61dafb; }
+.progress.node { width: 70%; background: #68a063; }
+.progress.python { width: 85%; background: #306998; }
+
+/*services*/
+.services{
+    padding: 80px;
+    padding-top: 140px;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: #f8f7fa;
+    text-align: center;
+    min-height: 100vh;
+}
+.services h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.services h2 span {
+    color: #7f00ff;
+}
+
+.services-grid {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    margin-top: 70px;
+}
+
+.service-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+    height: 250px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    text-align: center;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.service-card i {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #7f00ff;
+}
+
+.service-card h3 {
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    color: #444;
+}
+
